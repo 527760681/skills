@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude 执行，Codex 验收"
+  short_description: "让 Claude Code 使用 DeepSeek Flash 执行任务，由 Codex 独立验收"
+  default_prompt: "使用 $claude-worker，让 Claude 执行当前任务，由你分派、验收并整合结果。"
